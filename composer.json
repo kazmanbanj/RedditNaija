@@ -49,7 +49,7 @@
             "@php artisan key:generate --ansi"
         ],
         "post-install-cmd": [
-            "ln -sr storage/app/public public/storage"
+            "@php artisan storage:link"
         ]
     },
     "extra": {
